@@ -1,0 +1,74 @@
+Source: bengalos
+Section: metapackages
+Priority: optional
+Maintainer: BengalOS Maintainers <team@phosh.mobi>
+Uploaders:
+ Guido Günther <agx@sigxcpu.org>,
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+Homepage: https://phosh.mobi
+Vcs-Git: https://salsa.debian.org/BengalOS-team/pkgs/bengalos-base.git
+Vcs-Browser: https://salsa.debian.org/BengalOS-team/pkgs/bengalos-base
+
+Package: bengalos-base
+Architecture: all
+Depends:
+ busybox,
+ ca-certificates,
+ dosfstools,
+ e2fsprogs,
+ file,
+ hwdata,
+ inetutils-ping,
+ iptables,
+ iw,
+ kbd,
+ locales,
+ login,
+ mmc-utils,
+ nano,
+ network-manager,
+ openssh-client,
+ openssh-server,
+ openssl,
+ passwd,
+ rfkill,
+ rtkit,
+ screen,
+ systemd,
+ systemd-boot,
+ systemd-resolved,
+ usb-modeswitch,
+ usbutils,
+ wireless-regdb,
+ wireless-tools,
+ wpasupplicant,
+Description: OS Images for Phosh nightly builds - base dependencies
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This contains the necessary dependencies and files for the base system.
+
+Package: bengalos-phosh
+Architecture: all
+Depends:
+ alsa-ucm-conf,
+ alsa-utils,
+ bluetooth,
+ callaudiod,
+ libspa-0.2-bluetooth,
+ phosh-first-boot,
+ phosh-full,
+ phosh-phone,
+ phosh-tablet,
+ phrog,
+ pipewire-audio,
+ plymouth-theme-phosh,
+ systemd-homed,
+ wireplumber,
+Description: OS Images for Phosh nightly builds - Phosh dependencies
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This contains the necessary dependencies and files for the Phosh
+ graphical user interface.
