@@ -61,7 +61,6 @@ Depends:
  phosh-first-boot,
  phosh-full,
  phosh-phone,
- phosh-tablet,
  phrog,
  pipewire-audio,
  plymouth-theme-phosh,
