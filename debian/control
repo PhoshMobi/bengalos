@@ -57,6 +57,7 @@ Depends:
  alsa-utils,
  bluetooth,
  callaudiod,
+ firefox-esr-mobile-config,
  libspa-0.2-bluetooth,
  phosh-first-boot,
  phosh-full,
