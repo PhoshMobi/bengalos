@@ -25,6 +25,7 @@ Depends:
  iptables,
  iw,
  kbd,
+ less,
  locales,
  login,
  mmc-utils,
