@@ -1,3 +1,12 @@
+bengalos (0.0.1) unstable; urgency=medium
+
+  * phosh: Drop phosh-tablet. No point in having tablet and phone
+  * phosh: Add a webbrowser. We want a browser as part of the base system
+  * phosh: Add bazaar. Simplifies flatpak handling
+  * base: Add less
+
+ -- Guido Günther <agx@sigxcpu.org>  Sun, 14 Jun 2026 11:59:50 +0200
+
 bengalos (0) unstable; urgency=low
 
   * Initial release.
