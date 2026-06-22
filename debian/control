@@ -64,6 +64,8 @@ Depends:
  phosh-first-boot,
  phosh-full,
  phosh-phone,
+# Currently not in Debian
+ phosh-session-services,
  phrog,
  pipewire-audio,
  plymouth-theme-phosh,
