@@ -80,6 +80,7 @@ Description: OS Images for Phosh nightly builds - Phosh dependencies
 Package: bengalos-hw-support-qcom
 Architecture: all
 Depends:
+ bengalos-hw-support-qcom-initramfs,
  droid-juicer,
  firmware-atheros,
  firmware-qcom-soc,
@@ -95,3 +96,12 @@ Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
  .
  This package contains extra files for Qualcomm based phones.
+
+Package: bengalos-hw-support-qcom-initramfs
+Architecture: all
+Depends:
+ systemd-container,
+Description: OS Images for Phosh nightly builds - Phosh dependencies
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains extra files for the initramfs of Qualcomm based phones.
