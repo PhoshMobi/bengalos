@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: bengalos
 Upstream-Contact: Guido Günther <agx@sigxcpu.org>
-Source: https://salsa.debian.org/BengalOS-team/pkgs/bengalos-base
+Source: https://salsa.debian.org/BengalOS-team/pkgs/bengalos
 
 Files: *
 Copyright: Copyright (C) 2026 Phosh.mobi e.V.
