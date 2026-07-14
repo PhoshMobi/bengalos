@@ -1,0 +1,14 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = "configure" ]; then
+  # Ensure plymouth picks up the right theme This can be dropped with mkosi 27
+  # as we can then use mkosi.initrd.conf
+  cat <<EOF >/etc/plymouth/plymouthd.conf
+[Daemon]
+Theme=phosh
+EOF
+
+fi
+

@@ -77,6 +77,15 @@ Description: OS Images for Phosh nightly builds - Phosh dependencies
  This contains the necessary dependencies and files for the Phosh
  graphical user interface.
 
+Package: bengalos-initramfs
+Architecture: all
+Depends:
+ plymouth-theme-phosh,
+Description: OS Images for Phosh nightly builds - Initramfs support
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains additional initramfs support files.
+
 Package: bengalos-hw-support-qcom
 Architecture: all
 Depends:
