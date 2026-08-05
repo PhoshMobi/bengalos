@@ -62,6 +62,8 @@ Depends:
  bluetooth,
  callaudiod,
  firefox-esr-mobile-config,
+# Should move to meta-phosh
+ gnome-snapshot,
  libspa-0.2-bluetooth,
  phosh-first-boot,
  phosh-full,
