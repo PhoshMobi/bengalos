@@ -29,6 +29,7 @@ Depends:
  locales,
  login,
  mmc-utils,
+ mount,
  nano,
  network-manager,
  openssh-client,
@@ -41,6 +42,7 @@ Depends:
  systemd,
  systemd-boot,
  systemd-resolved,
+ systemd-tpm,
  usb-modeswitch,
  usbutils,
  wireless-regdb,
@@ -80,7 +82,9 @@ Description: OS Images for Phosh nightly builds - Phosh dependencies
 Package: bengalos-initramfs
 Architecture: all
 Depends:
+ mount,
  plymouth-theme-phosh,
+ systemd-tpm,
 Description: OS Images for Phosh nightly builds - Initramfs support
  BengalOS provides OS images for Phosh's nightly package builds.
  .
@@ -89,6 +93,7 @@ Description: OS Images for Phosh nightly builds - Initramfs support
 Package: bengalos-hw-support-qcom
 Architecture: all
 Depends:
+ alsa-ucm-conf,
  bengalos-hw-support-qcom-initramfs,
  droid-juicer,
  firmware-atheros,
