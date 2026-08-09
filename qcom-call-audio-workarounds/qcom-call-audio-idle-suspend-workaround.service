@@ -1,0 +1,13 @@
+[Unit]
+Description=Disable pulseaudio/pipewire suspend-on-idle module during call
+After=ModemManager.service
+ConditionUser=!@system
+
+[Service]
+ExecStart=/usr/bin/qcom-call-audio-idle-suspend-workaround.sh
+
+Restart=on-failure
+RestartSec=10s
+
+[Install]
+WantedBy=default.target

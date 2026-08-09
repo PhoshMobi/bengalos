@@ -1,1 +1,6 @@
+# q6voiced needs restart after systemd suspend
+qcom-call-audio-workarounds/q6voiced-resume-workaround.service /usr/lib/systemd/system/
+# Work around pipewire suspending audio streams
+qcom-call-audio-workarounds/qcom-call-audio-idle-suspend-workaround.service /usr/lib/systemd/user/
+qcom-call-audio-workarounds/qcom-call-audio-idle-suspend-workaround.sh /usr/bin/
 ucm2 usr/share/alsa
