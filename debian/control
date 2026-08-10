@@ -36,6 +36,7 @@ Depends:
  openssh-server,
  openssl,
  passwd,
+ pulseaudio-utils,
  rfkill,
  rtkit,
  screen,
