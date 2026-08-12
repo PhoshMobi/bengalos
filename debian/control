@@ -66,6 +66,8 @@ Depends:
 # Should move to meta-phosh
  gnome-snapshot,
  libspa-0.2-bluetooth,
+# Should move to meta-phosh
+ loupe,
  phosh-first-boot,
  phosh-full,
  phosh-phone,
