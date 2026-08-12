@@ -103,6 +103,7 @@ Depends:
  droid-juicer,
  firmware-atheros,
  firmware-qcom-soc,
+ hexagonrpcd,
  libdrm-freedreno1,
  libqmi-utils,
  make-dynpart-mappings,
