@@ -1,3 +1,59 @@
+bengalos (0.0.2) unstable; urgency=medium
+
+  * Add phosh-session-services.
+    They're currently not in Debian so they're not yet pulled in
+    via meta-phosh.
+  * gitignore more files
+  * Add initramfs package.
+    This allows us to ship some files for the initramfs
+  * Use a qualcomm specific package.
+    Would be nice to share this with Mobian
+  * Split out qcom initramfs support.
+    This keeps the initramfs lean
+  * Add udev rule
+  * Fix package name
+  * Fix URLs
+  * Improve package description
+  * Add initramfs package.
+    This allows us to enable plymouth early until we get a newer
+    mkosi.
+  * Add alsa-ucm profiles for SDM670.
+    Instead of forking yet another package we add it to our hardware
+    support.
+  * ucm: Add symlink for sargo.
+    When using uboot/EFI we get a different name atm.
+    See https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/4386
+  * Add mount and systemd-tpm dependencies.
+    Let's move them over from bengalos-recipes
+    Closes: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/20
+  * phosh: Add camera app
+  * ucm2: Fix symlink.
+  * Add Qualcomm call audio workarounds
+  * Create subuid/sugid on boot.
+    Eases container setup
+  * base: Add pulseaudio-utils.
+    It's small and helps diagnosing audio issues as most apps
+    still talk to pw via the pa api.
+  * Add default container policy.
+    We put it into /etc/skel so it will be applied to new users
+    This helps toolbox use
+    Closes: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/17
+  * phosh: Add image viewer
+  * qcom: Add hexagonrpcd.
+    It's masked so noting bad should happen
+  * sdm670: Use kernel with bengalos config applied.
+    Built via https://salsa.debian.org/BengalOS-team/pkgs/kernels/linux-sdm670
+  * phosh: Add phosh-osk-stevia-uim.
+    We want usuable Asian layouts out of the box
+  * Add sdm670 kernel package.
+    This allows us to update the kernel without having to modify the
+    recipes.
+    We use an extra meta package (rather than adding it to a hw-support
+    package) so we can still change the kernel via mkosi if we prefer that
+    for testing.
+
+ -- Guido Günther <agx@sigxcpu.org>  Thu, 20 Aug 2026 10:48:13 +0200
+
 bengalos (0.0.1) unstable; urgency=medium
 
   * phosh: Drop phosh-tablet. No point in having tablet and phone
