@@ -1,0 +1,15 @@
+[Unit]
+# See https://bugs.debian.org/1144906
+Description=Register UIM modules
+After=dbus.service
+ConditionPathExists=!/var/lib/uim
+
+[Service]
+Type=oneshot
+ExecStart=mkdir -p /var/lib/uim
+ExecStart=uim-module-manager --unregister-all --path /var/lib/uim
+ExecStart=uim-module-manager --register pyload --path /var/lib/uim
+ExecStart=uim-module-manager --register anthy-utf8 --path /var/lib/uim
+
+[Install]
+WantedBy=multi-user.target
