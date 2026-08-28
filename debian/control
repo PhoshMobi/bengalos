@@ -137,3 +137,13 @@ Description: OS Images for Phosh nightly builds - SDM670 kernel package
  .
  This package contains a dependency on the kernel package. It will eventually
  go away in favor of a generic kernel for Qualcomm based devices.
+
+Package: bengalos-kernel-sdm845
+Architecture: all
+Depends:
+ linux-image-7.2.0-next-20260820-sdm845+
+Description: OS Images for Phosh nightly builds - SDM845 kernel package
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains a dependency on the kernel package. It will eventually
+ go away in favor of a generic kernel for Qualcomm based devices.

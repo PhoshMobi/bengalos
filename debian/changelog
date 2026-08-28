@@ -1,3 +1,13 @@
+bengalos (0.0.3) unstable; urgency=medium
+
+  * uim: Install workaround to register modules
+    uim needs the modules registered. This happens in the postinst
+    and is stored in /var. As we don't want to rely on state there
+    we do this on each boot.
+  * Add sdm845 kernel package
+
+ -- Guido Günther <agx@sigxcpu.org>  Thu, 27 Aug 2026 16:52:33 +0200
+
 bengalos (0.0.2) unstable; urgency=medium
 
   * Add phosh-session-services.
