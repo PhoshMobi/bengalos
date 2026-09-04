@@ -1,0 +1,58 @@
+rows:
+  # TODO: add a nice banner
+  - section:
+      title: "Welcome to Bazaar"
+      subtitle:
+        string: |
+          Recommended apps that work well on mobile:
+      overflow-count: 8
+      appids:
+        list:
+          - com.github.geigi.cozy
+          - com.github.johnfactotum.Foliate
+          - org.gnome.World.Iotas
+          - io.github.alainm23.planify
+          - io.github.diegopvlk.Dosage
+          - org.gnome.Podcasts
+          - app.drey.Dialect
+          - io.gitlab.news_flash.NewsFlash
+          - net.kirgroup.confy
+          - de.schmidhuberj.tubefeeder
+          - de.schmidhuberj.Flare
+          - org.gnome.TextEditor
+          - org.gnome.Characters
+          - be.alexandervanhee.gradia
+          - me.sanchezrodriguez.passes
+          - de.wagnermartin.Plattenalbum
+          - de.schmidhuberj.DieBahn
+          - dev.geopjr.Tuba
+          - com.github.hugolabe.Wike
+          - de.haeckerfelix.Shortwave
+  - featured-carousel:
+      disable-auto-rotate: true
+      appids:
+        list:
+          - de.schmidhuberj.Flare
+          - io.github.alainm23.planify
+          - io.github.diegopvlk.Dosage
+          - io.gitlab.news_flash.NewsFlash
+          - com.github.geigi.cozy
+          - net.kirgroup.confy
+          - de.schmidhuberj.DieBahn
+          - dev.geopjr.Tuba
+  - section:
+      title: "Messaging"
+      list-type: rich
+      appids:
+        list:
+          - de.schmidhuberj.Flare
+          - im.dino.Dino
+  - section:
+      title: "Listen"
+      list-type: rich
+      appids:
+        list:
+          - com.github.geigi.cozy
+          - de.wagnermartin.Plattenalbum
+          - de.haeckerfelix.Shortwave
+
