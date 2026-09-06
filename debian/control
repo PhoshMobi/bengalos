@@ -31,6 +31,7 @@ Depends:
  mmc-utils,
  mount,
  nano,
+ neard,
  network-manager,
  openssh-client,
  openssh-server,
