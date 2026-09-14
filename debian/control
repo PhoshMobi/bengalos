@@ -63,11 +63,10 @@ Depends:
  bluetooth,
  callaudiod,
  firefox-esr-mobile-config,
-# TODO: Remove with meta-phosh 57
- gnome-calculator,
+ gstreamer1.0-tools,
  libspa-0.2-bluetooth,
  phosh-first-boot,
- phosh-full,
+ phosh-full (>= 57),
  phosh-phone,
 # TODO: Currently not in Debian
  phosh-session-services,
