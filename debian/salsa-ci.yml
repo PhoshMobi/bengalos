@@ -6,3 +6,14 @@ include:
 variables:
   SALSA_CI_DISABLE_WRAP_AND_SORT: 0
   SALSA_CI_WRAP_AND_SORT_ARGS: '-ast'
+  # Our nightly job builds against forky too
+  RELEASE: forky
+  # Add our nightly packages
+  SALSA_CI_EXTRA_REPOSITORY: "deb [trusted=yes] http://deb.phosh.mobi/nightly/ forky-nightly main non-free-firmware"
+  # Accept our forky-nightly
+  SALSA_CI_LINTIAN_SUPPRESS_TAGS: 'bad-distribution-in-changes-file'
+  # Piuparts does not know about our nightlies
+  SALSA_CI_DISABLE_PIUPARTS: 1
+  # No need to bother
+  SALSA_CI_DISABLE_BUILD_PACKAGE_I386: 1
+

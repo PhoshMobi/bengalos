@@ -1,4 +1,4 @@
-bengalos (0.0.3) unstable; urgency=medium
+bengalos (0.0.3) forky-nightly; urgency=medium
 
   * uim: Install workaround to register modules
     uim needs the modules registered. This happens in the postinst
