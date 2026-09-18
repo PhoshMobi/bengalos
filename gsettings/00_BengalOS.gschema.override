@@ -1,0 +1,5 @@
+[sm.puri.phosh:Phosh]
+enable-suspend=true
+
+[sm.puri.phosh.emergency-calls]
+enabled=true
