@@ -67,6 +67,7 @@ Depends:
  firefox-esr-mobile-config,
  gstreamer1.0-tools,
  libspa-0.2-bluetooth,
+# TODO: Currently not in Debian
  phosh-first-boot,
  phosh-full (>= 57),
  phosh-phone,
@@ -77,6 +78,8 @@ Depends:
  plymouth-theme-phosh,
  systemd-homed,
  wireplumber,
+# TODO: Add to meta-phosh
+ wl-clipboard,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
