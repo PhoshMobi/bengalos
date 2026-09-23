@@ -8,6 +8,7 @@ Standards-Version: 4.7.2
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
+ shellcheck,
 Homepage: https://phosh.mobi
 Vcs-Git: https://salsa.debian.org/BengalOS-team/pkgs/bengalos.git
 Vcs-Browser: https://salsa.debian.org/BengalOS-team/pkgs/bengalos
