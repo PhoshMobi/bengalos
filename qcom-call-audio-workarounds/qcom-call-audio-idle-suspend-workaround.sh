@@ -10,7 +10,7 @@ member=StateChanged
 
 dbus-monitor --system "type='signal',interface='$interface',member='$member'" |
 	while read -r line; do
-		state=$(echo "$line" | awk '/\<int32\>/ {print $2}')
+		state=$(echo "$line" | awk '/^int32 / {print $2}')
 		if [ -n "$state" ]; then
 			# Call State is based on https://www.freedesktop.org/software/ModemManager/doc/latest/ModemManager/ModemManager-Flags-and-Enumerations.html#MMCallState
 			if [ "$state" -eq '0' ] || [ "$state" -eq '3' ]; then
