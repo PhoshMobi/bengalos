@@ -79,8 +79,6 @@ Depends:
  plymouth-theme-phosh,
  systemd-homed,
  wireplumber,
-# TODO: Add to meta-phosh
- wl-clipboard,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
