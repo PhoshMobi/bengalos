@@ -3,4 +3,5 @@ usr/share/alsa/ucm2/Google/blueline/blueline.conf usr/share/alsa/ucm2/conf.d/sdm
 usr/share/alsa/ucm2/Google/blueline/blueline.conf usr/share/alsa/ucm2/conf.d/sdm845/google-GooglePixel3XL.conf
 usr/share/alsa/ucm2/Google/sargo/sargo.conf usr/share/alsa/ucm2/conf.d/sdm660/google-GooglePixel3a.conf
 usr/share/alsa/ucm2/OnePlus/enchilada/enchilada.conf usr/share/alsa/ucm2/conf.d/sdm845/oneplus-OnePlus6.conf
+usr/share/alsa/ucm2/OnePlus/fajita/fajita.conf usr/share/alsa/ucm2/conf.d/sdm845/oneplus-OnePlus6T.conf
 usr/share/alsa/ucm2/SHIFT/axolotl/axolotl.conf usr/share/alsa/ucm2/conf.d/sdm845/shift-SHIFTSHIFT6mq.conf
