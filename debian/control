@@ -86,6 +86,20 @@ Description: OS Images for Phosh nightly builds - Phosh dependencies
  This contains the necessary dependencies and files for the Phosh
  graphical user interface.
 
+Package: bengalos-dev
+Architecture: all
+Depends:
+ debuginfod,
+ gdb,
+ strace,
+ systemd-coredump,
+ ${misc:Depends},
+Description: OS Images for Phosh nightly builds - Development Tools
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains development and debug tooling and
+ configuration.
+
 Package: bengalos-initramfs
 Architecture: all
 Depends:
