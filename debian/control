@@ -16,6 +16,7 @@ Vcs-Browser: https://salsa.debian.org/BengalOS-team/pkgs/bengalos
 Package: bengalos-base
 Architecture: all
 Depends:
+ btrfs-progs,
  busybox,
  ca-certificates,
  dosfstools,
