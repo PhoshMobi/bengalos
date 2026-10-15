@@ -92,6 +92,7 @@ Architecture: all
 Depends:
  debuginfod,
  gdb,
+ ncdu,
  strace,
  systemd-coredump,
  ${misc:Depends},
