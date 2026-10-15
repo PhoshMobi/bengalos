@@ -95,6 +95,7 @@ Depends:
  ncdu,
  strace,
  systemd-coredump,
+ tcpdump,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Development Tools
  BengalOS provides OS images for Phosh's nightly package builds.
