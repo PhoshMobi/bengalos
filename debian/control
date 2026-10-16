@@ -93,6 +93,7 @@ Depends:
  debuginfod,
  gdb,
  ncdu,
+ netcat-openbsd,
  strace,
  systemd-coredump,
  tcpdump,
