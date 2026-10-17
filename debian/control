@@ -91,6 +91,7 @@ Package: bengalos-dev
 Architecture: all
 Depends:
  debuginfod,
+ drm-info,
  gdb,
  ncdu,
  netcat-openbsd,
