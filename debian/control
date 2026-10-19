@@ -98,6 +98,7 @@ Depends:
  strace,
  systemd-coredump,
  tcpdump,
+ tree,
  wlr-randr,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Development Tools
