@@ -1,3 +1,6 @@
+[org.gnome.settings-daemon.plugins.housekeeping]
+donation-reminder-enabled=false
+
 [sm.puri.phosh:Phosh]
 enable-suspend=true
 
