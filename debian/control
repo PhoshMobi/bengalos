@@ -92,6 +92,7 @@ Architecture: all
 Depends:
  debuginfod,
  drm-info,
+ evtest,
  gdb,
  ncdu,
  netcat-openbsd,
