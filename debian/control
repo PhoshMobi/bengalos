@@ -122,6 +122,7 @@ Description: OS Images for Phosh nightly builds - Initramfs support
 Package: bengalos-hw-support-qcom
 Architecture: all
 Depends:
+ 81voltd,
  alsa-ucm-conf,
  bengalos-hw-support-qcom-initramfs,
  droid-juicer,
