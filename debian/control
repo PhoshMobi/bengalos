@@ -94,6 +94,7 @@ Depends:
  drm-info,
  evtest,
  gdb,
+ geoclue-2-demo,
  ncdu,
  netcat-openbsd,
  strace,
