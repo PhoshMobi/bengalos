@@ -95,6 +95,7 @@ Depends:
  evtest,
  gdb,
  geoclue-2-demo,
+ grim,
  heaptrack,
  ncdu,
  netcat-openbsd,
