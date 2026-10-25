@@ -92,13 +92,18 @@ Architecture: all
 Depends:
  debuginfod,
  drm-info,
+ evtest,
  gdb,
+ geoclue-2-demo,
+ grim,
+ heaptrack,
  ncdu,
  netcat-openbsd,
  strace,
  systemd-coredump,
  tcpdump,
  tree,
+ valgrind,
  wlr-randr,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Development Tools
