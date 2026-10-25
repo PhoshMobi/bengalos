@@ -1,3 +1,4 @@
-misc/tmpfiles.d/*.conf /usr/lib/tmpfiles.d/
-skel /etc/
-uim/uim-workaround.service /usr/lib/systemd/system/
+homed/*.conf usr/lib/systemd/
+misc/tmpfiles.d/*.conf usr/lib/tmpfiles.d/
+skel etc/
+uim/uim-workaround.service usr/lib/systemd/system/
