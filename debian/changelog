@@ -1,3 +1,100 @@
+bengalos (0.0.4) forky-nightly; urgency=medium
+
+  [ Guido Günther ]
+  * Add misc:Depends
+  * Update ci for BengalOS
+  * phosh: Add some curated apps.
+    Use the apps we also install on demo-phones
+  * Drop postinst workaround.
+    We handle this in bengalos-recipes now
+  * phosh: Enable emergency calls and suspend.
+    These should be enabled but they're off in Phosh atm.
+  * ci: Use our shared variables
+  * phosh: Add wl-clipboard.
+    Useful and doesn't need much space
+  * call-audio-suspend-workaround: Drop pulseaudio support.
+    We use pipewire
+  * call-audio-suspend-workaround: Fix DBus match.
+    Our mawk doesn't handle the work match.
+  * Lint scripts
+  * beganlos-hw-support-qcom: Fix sorting.
+    Fixes: a5e9d1a ("ucm2: Add OnePlus enchilada fajita profile")
+  * Drop wl-clipboard.
+    Pulled in via meta-phosh nowadays
+  * gbp.conf: Fix packaging branch and tag format
+  * Add development package.
+    This will allow us to keep the systext simple by just pulling in
+    a package. We can also add config files here to build a conf-ext.
+  * dev: Add tool to analyze disk use on the command line
+  * dev: Add tcpdump
+  * dev: Add netcat
+  * dev: Add drm_info command.
+    Useful to debug display properties
+  * dev: Add wlr-randr.
+    Useful to check compositor properties
+  * Add sc7280 kernel package.
+    This will pull in the latest sc7280 kernels
+  * hw-support-qcom: Add 81voltd.
+    Helps: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/40
+  * dev: Add evtest.
+    Has fewer dependencies then libinput-tools and is hopefully
+    sufficient.
+  * dev: Add geoclue demo.
+    Has minimal dependencies and eases debugging location issues.
+  * dev: Ease analyzing memory leaks
+  * dev: Add screenshot cli tool.
+    Useful when debugging remotely
+  * base: Use relative target path
+  * base: Use ext4 for homed containers by default.
+    It's less flexibile but more robust than BTRFS, see
+    https://github.com/systemd/systemd/issues/19398
+    and
+    https://lore.kernel.org/linux-btrfs/Yfi2gVf5QOXkaM6+@hungrycats.org/
+    Users can switch to btrfs easily by creating an appropriate container.
+  * base: Create ssh keys on every boot.
+    This makes sure we have keys even when sshd is not used
+    initially.
+    We base that on the config moved over from bengalos-recipes.
+    Closes: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/23
+
+  [ David Heidelberg ]
+  * Introduce neard daemon (NFC)
+  * ucm2: Link blueline profile into conf.d.
+    The Pixel 3 sound card reports driver "sdm845" and longname
+    "google-GooglePixel3", but nothing linked the blueline UCM profile into
+    conf.d/sdm845/, so alsaucm failed to import a use case configuration for
+    it. Add the link like sargo and axolotl already have.
+  * ucm2: Link blueline profile into conf.d for 3 XL too.
+    Pixel 3 XL uses same configuration, but it's named 3 XL,
+    thus google-Pixel3.conf doesn't cover it.
+  * ucm2: Add OnePlus fajita profile symlink.
+    Missed in the original commit. Tested by user.
+    Fixes: a5e9d1a ("ucm2: Add OnePlus enchilada fajita profile")
+
+  [ Manuel Traut ]
+  * ucm2: Add OnePlus enchilada fajita profile.
+    Taken from: https://gitlab.com/sdm845-mainline/alsa-ucm-conf
+    commit 191fd516125449b9eda44b0c4252e5bdc1a8f60f
+
+  [ Chris Vogel ]
+  * base: Add dependency on btrfs-progs.
+    This will enable the use of fs-type=btrfs and auto-resize-mode=shrink-and-grow
+    in systemd-homed.
+    This way the /home/<user>.home file is grown to the value defined by disk-size
+    (or the default of 85% of available space for LUKS2) and after logout shrinked
+    to the minimum size leaving space to create other users.
+  * base: Disable gnome donation reminder.
+    Disable Gnome Donation notification. Notifications on mobile devices are more
+    delicate than on desktops. We do not know when and where we'll interrupt and
+    distract users.
+    Closes: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/52
+
+  [ Alexander Martinz ]
+  * dev: Add tree.
+    Useful to list directory structures.
+
+ -- Guido Günther <agx@sigxcpu.org>  Sun, 25 Oct 2026 13:53:41 +0100
+
 bengalos (0.0.3) forky-nightly; urgency=medium
 
   * uim: Install workaround to register modules
