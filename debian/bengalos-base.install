@@ -1,4 +1,5 @@
 homed/*.conf usr/lib/systemd/
 misc/tmpfiles.d/*.conf usr/lib/tmpfiles.d/
 skel etc/
+ssh/sshd-keygen.service.d/ usr/lib/systemd/system/
 uim/uim-workaround.service usr/lib/systemd/system/
