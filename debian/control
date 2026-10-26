@@ -94,7 +94,6 @@ Depends:
  drm-info,
  evtest,
  gdb,
- geoclue-2-demo,
  grim,
  heaptrack,
  ncdu,
