@@ -1,3 +1,12 @@
+bengalos (0.0.5) forky-nightly; urgency=medium
+
+  * Revert "dev: Add geoclue demo"
+    This reverts commit 49a6ea1b5c2733d3994bdd7c65a0504c6fcef88c.
+    This pulls in geoclue which in turn pulls in the schema. The half
+    built schema break the dev sysext.
+
+ -- Guido Günther <agx@sigxcpu.org>  Mon, 26 Oct 2026 17:34:41 +0100
+
 bengalos (0.0.4) forky-nightly; urgency=medium
 
   [ Guido Günther ]
