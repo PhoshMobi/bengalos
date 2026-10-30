@@ -1,0 +1,17 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = configure ]; then
+  mkdir -p /etc/apparmor.d/local/
+
+  cat <<EOF >${DPKG_ROOT:-}/etc/apparmor.d/local/usr.libexec.geoclue
+# See https://salsa.debian.org/freedesktop-team/geoclue-2.0/-/merge_requests/21
+/{usr/share/factory/,}etc/geoclue/geoclue.conf r,
+/{usr/share/factory/,}etc/geoclue/conf.d/ r,
+/{usr/share/factory/,}etc/geoclue/conf.d/*.conf r,
+/{usr/share/factory/,}etc/geolocation r,
+EOF
+fi
+
+#DEBHELPER#
