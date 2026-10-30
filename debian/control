@@ -47,6 +47,7 @@ Depends:
  systemd-boot,
  systemd-resolved,
  systemd-tpm,
+ systemd-zram-generator,
  usb-modeswitch,
  usbutils,
  wireless-regdb,
