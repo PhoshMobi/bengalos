@@ -171,7 +171,7 @@ Description: OS Images for Phosh nightly builds - SC7280 kernel package
 Package: bengalos-kernel-sdm670
 Architecture: all
 Depends:
- linux-image-7.0.10-sdm670+,
+ linux-image-7.2.3-sdm670+,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - SDM670 kernel package
  BengalOS provides OS images for Phosh's nightly package builds.
