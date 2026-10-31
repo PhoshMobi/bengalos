@@ -163,6 +163,22 @@ Description: OS Images for Phosh nightly builds - Qualcomm initramfs support
  .
  This package contains extra files for the initramfs of Qualcomm based phones.
 
+Package: bengalos-hw-support-rk3399
+Architecture: all
+Depends:
+ alsa-ucm-conf,
+ bluez-firmware,
+ eg25-manager,
+ firmware-brcm80211,
+ firmware-misc-nonfree,
+ mtd-utils,
+ ${misc:Depends},
+Description: OS Images for Phosh nightly builds - RK3399 support
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains extra files for RK3399 based phones like the
+ PINE64 PinePhone Pro.
+
 Package: bengalos-kernel-rk3399
 Architecture: all
 Depends:
