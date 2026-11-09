@@ -1,0 +1,13 @@
+[Unit]
+Description=Configure multi-gen LRU thrashing prevention
+Documentation=https://www.kernel.org/doc/html/next/admin-guide/mm/multigen_lru.html
+ConditionPathExists=/sys/kernel/mm/lru_gen/min_ttl_ms
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'echo 500 > /sys/kernel/mm/lru_gen/min_ttl_ms'
+ExecStop=/bin/sh -c 'echo 0 > /sys/kernel/mm/lru_gen/min_ttl_ms'
+
+[Install]
+WantedBy=basic.target

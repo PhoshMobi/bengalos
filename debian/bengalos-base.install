@@ -3,3 +3,7 @@ misc/tmpfiles.d/*.conf usr/lib/tmpfiles.d/
 skel etc/
 ssh/sshd-keygen.service.d/ usr/lib/systemd/system/
 uim/uim-workaround.service usr/lib/systemd/system/
+# zram configuration
+zram/bengalos-mmglru.service usr/lib/systemd/system/
+zram/sysctl.d usr/lib/
+zram/zram-generator.conf.d usr/lib/systemd/
