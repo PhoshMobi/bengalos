@@ -105,6 +105,7 @@ Depends:
  tcpdump,
  tree,
  valgrind,
+ wayland-utils,
  wlr-randr,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Development Tools
