@@ -1,3 +1,5 @@
 start-on-curated: true
 curated-config-paths:
   - /etc/bazaar/curated.yaml
+txt-blocklist-paths:
+  - /etc/bazaar/blocklist.txt
