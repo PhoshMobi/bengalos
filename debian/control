@@ -27,6 +27,7 @@ Depends:
  iptables,
  iw,
  kbd,
+ kitty-terminfo,
  less,
  locales,
  login,
