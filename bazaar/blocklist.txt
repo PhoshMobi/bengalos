@@ -1,0 +1,14 @@
+# pulled in via phosh metapackages (phosh-full)
+com.github.neithern.g4music
+org.gnome.Calendar
+org.gnome.Calls
+org.gnome.Contacts
+org.gnome.Loupe
+org.gnome.Papers
+org.gnome.Snapshot
+org.gnome.Todo
+org.gnome.Usage
+org.gnome.Weather
+org.gnome.clock
+org.sigxcpu.Livi
+sm.puri.Chatty
