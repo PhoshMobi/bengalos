@@ -1,0 +1,9 @@
+[Unit]
+Description=Update subordinate UID/GID ranges for the first sudo group member
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bengalos-subuid-helper
+User=root
+Group=root

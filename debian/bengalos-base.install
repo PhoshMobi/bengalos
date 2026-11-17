@@ -2,6 +2,10 @@ homed/*.conf usr/lib/systemd/
 misc/tmpfiles.d/*.conf usr/lib/tmpfiles.d/
 skel etc/
 ssh/sshd-keygen.service.d/ usr/lib/systemd/system/
+# subuid/subdid helper
+subuid/bengalos-subuid-helper usr/bin/
+subuid/bengalos-subuid-helper.path usr/lib/systemd/system/
+subuid/bengalos-subuid-helper.service usr/lib/systemd/system/
 uim/uim-workaround.service usr/lib/systemd/system/
 # zram configuration
 zram/bengalos-mmglru.service usr/lib/systemd/system/
