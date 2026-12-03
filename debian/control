@@ -77,6 +77,8 @@ Depends:
  phosh-phone,
 # TODO: Currently not in Debian
  phosh-session-services,
+# TODO: Currently not in Debian
+ phosh-wifi-qr-connect,
  phrog,
  pipewire-audio,
  plymouth-theme-phosh,
