@@ -106,6 +106,7 @@ Depends:
  systemd-coredump,
  tcpdump,
  tree,
+ v4l-utils,
  valgrind,
  wayland-utils,
  wlr-randr,
