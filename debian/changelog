@@ -1,3 +1,48 @@
+bengalos (0.0.6) forky-nightly; urgency=medium
+
+  [ Guido Günther ]
+  * base: Install geoclue apparmor override
+    geoclue tracks it as conf file (but not as file in the package) so in
+    order to avoid an divert we simply create it in the postinst.
+    Works around https://salsa.debian.org/freedesktop-team/geoclue-2.0/-/merge_requests/21
+    Helps: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/48
+  * ucm/sargo: Rename to match upstream LPI MI2S ports.
+    See https://gitlab.com/sdm670-mainline/alsa-ucm-conf/-/commit/1e39c9fce12cb521bb53a6422532822b2e4faa10
+  * ucm/sargo: Add voicemode topoligies.
+    See https://gitlab.com/sdm670-mainline/alsa-ucm-conf/
+  * sdm670: Update to 7.2.3
+  * base: Add zram configuration.
+    This allows us to work better under low memory conditions.
+    This is based on what the Librem 5 does in librem5-base.
+  * base: Add helper to add user to subuid/subgid.
+    We check for a homed container. If that is there we likely have a
+    user and thus create the subuid/subgid mappings for the user in
+    the sudo grup.
+    This is a workaround for
+    https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/16
+    which at least fixes the initial user created via first-boot.
+  * dev: Add wayland-info to inspect compositor information.
+    It's useful and has no additional dependencies
+  * phosh: Add wifi-qr-connect.
+    Allows us to connect to Wi-Fi networks scanned from QR codes
+  * dev: Add v4l-utils.
+    Useful to inspect camera properties
+  * ucm2: Support Fairphone 5.
+    This is based on the ucm2 profiles from the sc7280-mainline project at
+    https://github.com/sc7280-mainline
+    The device doesn't need a symlink as the profile is called fp5 in the
+    first place.
+
+  [ Evangelos Ribeiro Tzaras ]
+  * vcs: Ignore temporary files
+  * bazaar: Add blocklist.
+    Closes: https://salsa.debian.org/BengalOS-team/pkgs/bengalos/-/work_items/1
+  * base: Add kitty-terminfo.
+    Drops my need to `export TERM=xterm` whenever I ssh.
+    Occupies around 120kb disk space.
+
+ -- Guido Günther <agx@sigxcpu.org>  Wed, 09 Dec 2026 12:28:42 +0100
+
 bengalos (0.0.5) forky-nightly; urgency=medium
 
   * Revert "dev: Add geoclue demo"
