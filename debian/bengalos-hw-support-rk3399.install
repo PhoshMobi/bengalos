@@ -1,0 +1,3 @@
+rk3399/ModemManager.service.d /usr/lib/systemd/system/
+# Alsa use case manager config from pmaports' device-pine64-pinephonepro
+rk3399/ucm2 usr/share/alsa

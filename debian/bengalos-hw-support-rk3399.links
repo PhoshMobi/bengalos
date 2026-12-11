@@ -1,0 +1,3 @@
+# Same card names as pmaports' device-pine64-pinephonepro
+usr/share/alsa/ucm2/PinePhonePro/PINE64-PinePhonePro-.conf usr/share/alsa/ucm2/conf.d/simple-card/PINE64-PinePhonePro-.conf
+usr/share/alsa/ucm2/PinePhonePro/PINE64-PinePhonePro-.conf usr/share/alsa/ucm2/conf.d/simple-card/simple-card.conf
