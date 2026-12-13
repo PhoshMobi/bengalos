@@ -1,8 +1,8 @@
-[org.gnome.settings-daemon.plugins.housekeeping]
-donation-reminder-enabled=false
-
-[sm.puri.phosh:Phosh]
+[mobi.phosh.shell]
 enable-suspend=true
 
-[sm.puri.phosh.emergency-calls]
+[mobi.phosh.shell.emergency-calls]
 enabled=true
+
+[org.gnome.settings-daemon.plugins.housekeeping]
+donation-reminder-enabled=false
