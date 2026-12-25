@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=BengalOS
+Description=Continues the splash shown by systemd-stub
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/bengalos
+ScriptFile=/usr/share/plymouth/themes/bengalos/bengalos.script

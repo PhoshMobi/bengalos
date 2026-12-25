@@ -7,6 +7,17 @@ Files: *
 Copyright: Copyright (C) 2026 Phosh.mobi e.V.
 License: GPL-3+
 
+Files: plymouth/*
+Copyright: 2020 Purism, SPC
+           2020 Arnaud Ferraris <aferraris@debian.org>
+           2026 Phosh.mobi e.V.
+License: GPL-3+
+
+Files: plymouth/logo*.png
+Copyright: 2022 Guido Günther
+           2026 Phosh.mobi e.V.
+License: CC-BY-SA-4
+
 License: GPL-3+
  This package is free software; you can redistribute it and/or modify
  it under the terms of the GNU General Public License as published by
@@ -23,3 +34,11 @@ License: GPL-3+
  .
  On Debian systems, the complete text of the GNU General
  Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
+
+License: CC-BY-SA-4
+ This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+ International License.
+ .
+ On Debian systems, the complete text of the Creative Commons
+ Attribution-ShareAlike 4.0 International License can be found in
+ "/usr/share/common-licenses/CC-BY-SA-4.0".

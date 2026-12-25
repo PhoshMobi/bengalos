@@ -81,10 +81,13 @@ Depends:
  phosh-wifi-qr-connect,
  phrog,
  pipewire-audio,
- plymouth-theme-phosh,
+ plymouth-theme-bengalos,
  systemd-homed,
  wireplumber,
  ${misc:Depends},
+Recommends:
+# TODO: drop once all devices use BengalOS theme
+ plymouth-theme-phosh,
 Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
  .
@@ -121,9 +124,12 @@ Package: bengalos-initramfs
 Architecture: all
 Depends:
  mount,
- plymouth-theme-phosh,
+ plymouth-theme-bengalos,
  systemd-tpm,
  ${misc:Depends},
+Recommends:
+# TODO: drop once all devices use BengalOS theme
+ plymouth-theme-phosh,
 Description: OS Images for Phosh nightly builds - Initramfs support
  BengalOS provides OS images for Phosh's nightly package builds.
  .
@@ -222,3 +228,15 @@ Description: OS Images for Phosh nightly builds - SDM845 kernel package
  .
  This package contains a dependency on the kernel package. It will eventually
  go away in favor of a generic kernel for Qualcomm based devices.
+
+Package: plymouth-theme-bengalos
+Architecture: all
+Depends:
+ plymouth,
+ plymouth-label,
+ ${misc:Depends},
+Description: OS Images for Phosh nightly builds - Boot splash
+ BengalOS provides OS images for Phosh's nightly package builds.
+ .
+ This package contains a Plymouth theme that continues the splash shown
+ by systemd-stub.
