@@ -1,3 +1,35 @@
+bengalos (0.0.7) forky-nightly; urgency=medium
+
+  [ Rudraksha Gupta ]
+  * Add rk3399 kernel package.
+    This will pull in the latest rk3399 kernels for the PINE64 PinePhone
+    Pro.
+  * Add RK3399 hardware support package.
+    Like bengalos-hw-support-qcom this pulls in what RK3399 based phones
+    like the PINE64 PinePhone Pro need on top of the kernel: the Wi-Fi and
+    Bluetooth firmware, eg25-manager for the modem, the DisplayPort firmware
+    and mtd-utils to erase the SPI flash before installing to the eMMC.
+    It also ships the PinePhone Pro's ALSA use case configuration from
+    pmaports' device-pine64-pinephonepro as alsa-ucm-conf doesn't have one
+    and makes ModemManager keep the modem across system suspend.
+
+  [ Guido Günther ]
+  * sdm670: Bump kernel to 7.2.14
+  * gsettings: Adjust to Phosh's schema migration
+  * sargo: Fix headphone names.
+    The inexistent names had a higher priority and thus got selected
+    even when not present. Matching the kernel names also lets the
+    headphone go away when nothing is plugged in.
+    Tested-by: Micheal (@ml8620)
+    Closes: https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items/69
+  * Add plymouth theme.
+    Uses same image as the splash in the unified kernel image.
+    Phoshi's eyes blink to show progress. The last frame remains visible
+    when plymouth gets deactivated the eyes can be opened via:
+      plymouth display-message --text=splash-handover
+
+ -- Guido Günther <agx@sigxcpu.org>  Fri, 25 Dec 2026 16:27:42 +0100
+
 bengalos (0.0.6) forky-nightly; urgency=medium
 
   [ Guido Günther ]
