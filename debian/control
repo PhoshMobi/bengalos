@@ -215,7 +215,7 @@ Description: OS Images for Phosh nightly builds - SDM670 kernel package
 Package: bengalos-kernel-sdm845
 Architecture: all
 Depends:
- linux-image-7.2.0-next-20260820-sdm845+,
+ linux-image-7.4.0-sdm845+,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - SDM845 kernel package
  BengalOS provides OS images for Phosh's nightly package builds.
