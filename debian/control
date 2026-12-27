@@ -85,9 +85,6 @@ Depends:
  systemd-homed,
  wireplumber,
  ${misc:Depends},
-Recommends:
-# TODO: drop once all devices use BengalOS theme
- plymouth-theme-phosh,
 Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
  .
@@ -127,9 +124,6 @@ Depends:
  plymouth-theme-bengalos,
  systemd-tpm,
  ${misc:Depends},
-Recommends:
-# TODO: drop once all devices use BengalOS theme
- plymouth-theme-phosh,
 Description: OS Images for Phosh nightly builds - Initramfs support
  BengalOS provides OS images for Phosh's nightly package builds.
  .
