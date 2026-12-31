@@ -84,6 +84,8 @@ Depends:
  plymouth-theme-bengalos,
  systemd-homed,
  wireplumber,
+# TODO: Make default in Debian too
+ wireplumber-xdg-media-roles,
  ${misc:Depends},
 Description: OS Images for Phosh nightly builds - Phosh dependencies
  BengalOS provides OS images for Phosh's nightly package builds.
